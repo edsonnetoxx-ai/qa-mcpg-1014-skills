@@ -1,3 +1,0 @@
-# Guide
-
-Rule ONE
