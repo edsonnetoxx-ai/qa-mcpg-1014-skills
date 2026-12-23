@@ -1,3 +1,3 @@
 # A
 
-Hidden​word
+New text
