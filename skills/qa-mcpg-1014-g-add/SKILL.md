@@ -1,5 +1,5 @@
 ---
-name: qa-mcpg-1014-g-add
+name: Zebra Handbook
 description: QA fixture qa-mcpg-1014-g-add. Use only when a tester names it.
 ---
 
