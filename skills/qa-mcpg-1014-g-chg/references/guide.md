@@ -1,3 +1,3 @@
 # Guide
 
-Rule TWO
+Rule THREE
