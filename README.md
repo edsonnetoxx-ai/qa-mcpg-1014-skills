@@ -1,2 +1,3 @@
-# qa-mcpg-1014-skills
-Synthetic QA fixtures. No real data.
+# QA fixtures
+
+Synthetic files for a software test. No real data, no secrets.
