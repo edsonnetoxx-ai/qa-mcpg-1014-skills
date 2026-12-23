@@ -1,3 +1,1 @@
-# Notes
-
-Not a skill.
+Note 20
